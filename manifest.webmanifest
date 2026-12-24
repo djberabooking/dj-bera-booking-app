@@ -1,0 +1,14 @@
+{
+  "name": "DJ Bera Booking",
+  "short_name": "DJ Bera",
+  "description": "Privatna evidencija DJ nastupa, bukinga i finansija.",
+  "lang": "bs",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

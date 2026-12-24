@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#101010"/>
+<rect x="18" y="18" width="476" height="476" rx="98" fill="none" stroke="#d5ad55" stroke-width="8"/>
+<text x="256" y="226" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="8" fill="#d5ad55">DJ</text>
+<path d="M92 260H420" stroke="#d5ad55" stroke-width="5"/>
+<text x="256" y="350" text-anchor="middle" font-family="Arial,sans-serif" font-size="72" font-weight="800" letter-spacing="4" fill="#f4f1e9">BERA</text>
+<text x="256" y="408" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="9" fill="#d5ad55">BOOKING</text>
+</svg>

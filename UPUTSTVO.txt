@@ -1,0 +1,14 @@
+DJ BERA BOOKING – PRIVATNA PWA APLIKACIJA
+
+1. Objavi sadržaj foldera dj-bera-booking-app na HTTPS hostingu (npr. postojeći hosting).
+2. Otvori adresu u Chrome na Android telefonu.
+3. Izaberi meni ⋮ > Dodaj na početni ekran / Instaliraj aplikaciju.
+4. Pri prvom pokretanju postavi PIN od 4 cifre.
+5. Podaci se čuvaju lokalno u pregledaču ovog uređaja. Redovno koristi Izvoz rezervne kopije.
+6. Dugme Backup na e-mail preuzima JSON kopiju i otvara novu poruku na djberabooking@gmail.com; potrebno je ručno priložiti preuzetu datoteku i poslati poruku.
+7. Uvoz kopije zamjenjuje postojeće rezervacije.
+
+NAPOMENE:
+- PIN je zaštita ulaza u aplikaciju, nije enkripcija baze podataka.
+- Otisak prsta nije uključen u ovu verziju. Za pouzdanu biometriju potrebna je WebAuthn/passkey prijava uz serversku podršku i HTTPS.
+- Automatsko slanje e-maila u pozadini nije moguće iz obične PWA bez posebnog serverskog servisa i autorizacije e-mail naloga.
